@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio-/-Bernardo-Nardelli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav id="nav">
+            <div><a href="#section-apresentacao"><h1>Bernardo<br>Nardelli</h1></a></div>
+            <div><a href="#section-sobre-mim"><h1>Sobre mim</h1></a></div>
+            <div><a href="#skills"><h1>Skills</h1></a></div>
+            <div><a href="#projetos"><h1>Projetos</h1></a></div>
+            <div><a href="#contato"><h1>Contato</h1></a></div>
+
+            <label id="lamp">
+              <input id="checkbox" type="checkbox" onclick="darkmode()">
+              <img id="lamp_on" src="imagens/lamp-on.png" alt="lamp-on">
+              <img id="lamp_off" src="imagens/lamp-off.png" alt="lamp-off">
+            </label>
+        </nav>
+              <div id="linha"></div>
+    </header>
+    <section id="section-apresentacao">
+        <div id="apresentacao"><button onclick="typeWriter()">Clique</button>
+        <p id="demo"></p>
+        </div>
+    </section>
+    <section id="section-sobre-mim">
+            <nav><h1>Sobre-mim</h1></nav>
+            <div><img src="imagens/imagem-1.jpg" alt="">
+              <h1>Olá, sou aluno do segundo ano do ensino
+              <br> médio técnico do COTEMIG, tenho 16 anos,
+              <br> possuo conhecimento inicial em HTML, CSS, e JavaScript,
+              <br> sou fissurado em tecnologia desde os 10 anos
+              <br> e aspiro
+              <br> me formar em engenharia da computação
+              <br> e ser desenvolvedor fullstack </>.
+              </h1>
+            </div>      
+    </section>
+    <section id="skills">
+        <div class="skills-painel" id="html">HTML</div>
+        <dialog id="dialogHTML">Criação de sites básicos<br>Correção de erros<br><button id="closeHTML">Fechar</button></dialog>
+        <div class="skills-painel" id="mysql">MySQL</div>
+        <dialog id="dialogMYSQL">Criação e gerenciamento de bancos de dados<br>Consultas SQL<br><button id="closeMYSQL">Fechar</button></dialog>
+        <div class="skills-painel" id="csharp">C#</div>
+        <dialog id="dialogCsharp">Desenvolvimento de aplicações<br>Programação orientada a objetos<br><button id="closeCsharp">Fechar</button></dialog>
+        <div class="skills-painel" id="css">CSS</div>
+        <dialog id="dialogCSS">Estilização e design responsivo<br>Layouts modernos<br><button id="closeCSS">Fechar</button></dialog>
+        <div class="skills-painel" id="gestao">Gestão<br>criativa</div>
+        <dialog id="dialogGestao">Liderança de equipes<br>Planejamento estratégico<br><button id="closeGestao">Fechar</button></dialog>
+        <div class="skills-painel" id="comunicacao">Comunicações</div>
+        <dialog id="dialogComunicacao">Comunicação interpessoal<br>Apresentações eficazes<br><button id="closeComunicacao">Fechar</button></dialog>
+    </section>
+    <section id="projetos">
+      <h2>Meus Projetos</h2>
+      <div id="slider-container"><button id="anterior">&#10094;</button>
+        <div id="slider">
+          <div class="slide">
+            <a href="https://nardelli1.github.io/site-pessoal-E-commerce/" target="_blank">
+                <img src="projetos/gryphon-HTML.png" alt="Projeto HTML">
+            </a>
+            <p>Projeto 1 — Meu primeiro site em HTML</p>
+          </div>
+          <div class="slide">
+            <a href="https://nardelli1.github.io/site-tulen-replica/" target="_blank">
+                <img src="projetos/tulen-CSS.png" alt="Projeto css">
+            </a>
+            <p>Projeto 2 — Página estilizada com CSS</p>
+          </div>
+          <div class="slide">
+            <a href="#projetos">
+                <img src="projetos/vetores-Csharp.png" alt="Projeto c#">
+            </a>
+            <p>Projeto 3 — Pequeno projeto em c#</p>
+          </div>
+          <div class="slide">
+            <a href="#projetos">
+                <img src="projetos/Seguranca-MySql.png" alt="Projeto MySql">
+            </a>
+            <p>Projeto 3 — projeto em MySql</p>
+          </div>
+        </div>
+        <button id="proximo">&#10095;</button>
+      </div>
+    </section>
+    <footer>
+      <div id="painel-contato">
+        <div class="contato-flex">
+          <img src="contato/image 3.svg" alt="Ícone de e-mail">
+          <div>
+            <h2>E-MAIL</h2>
+            <h3>22403221@aluno.cotemig.com.br</h3>
+          </div>
+        </div>
+        <div class="contato-flex">
+          <img src="contato/image 2.svg" alt="Ícone de telefone">
+          <div>
+            <h2>TELEFONE</h2>
+            <h3>+55 (31) 99399-6505</h3>
+          </div>
+        </div>
+        <div class="contato-flex">
+          <img src="contato/image 1.png" alt="Ícone do GitHub">
+          <div>
+            <h2>GITHUB</h2>
+            <h3><a href="https://github.com/Nardelli1" target="_blank">Github/Nardelli1</a></h3>
+          </div>
+        </div>
+      </div>
+      <form id="contato" action="#">
+        <h1>Entre em contato</h1>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" required>
+      
+        <label for="e-mail">E-mail</label>
+        <input type="email" id="e-mail" name="email" required>
+
+        <label for="telefone">Telefone</label>
+        <input type="tel" name="telefone" id="telefone" placeholder="(31)99999-9999" oninput="mascara_telefone()" maxlength="14">
+      
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+      
+        <input type="submit" id="enviar" value="Enviar">
+      </form>
+    </footer>
+</body>
+</html>
